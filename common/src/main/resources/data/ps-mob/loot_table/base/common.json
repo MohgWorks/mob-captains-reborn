@@ -1,0 +1,460 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:potion",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Medkit",
+                "color": "#ff45f6",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:potion_contents": {
+                  "custom_effects": [
+                    {
+                      "id": "minecraft:instant_health",
+                      "amplifier": 4,
+                      "duration": 240
+                    }
+                  ]
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_potion",
+              "id": "minecraft:strong_healing"
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 90
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:shield",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Riot Shield",
+                "color": "#2c348f",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:base_color": "white",
+                "minecraft:banner_patterns": [
+                  {
+                    "color": "cyan",
+                    "pattern": "gradient_up"
+                  },
+                  {
+                    "color": "light_gray",
+                    "pattern": "half_horizontal_bottom"
+                  },
+                  {
+                    "color": "gray",
+                    "pattern": "stripe_middle"
+                  },
+                  {
+                    "color": "gray",
+                    "pattern": "border"
+                  }
+                ]
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:unbreaking": {
+                  "type": "minecraft:uniform",
+                  "min": 3,
+                  "max": 5
+                },
+                "minecraft:protection": {
+                  "type": "minecraft:uniform",
+                  "min": 2,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stick",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Knockback Stick",
+                "color": "#ff9d00",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:knockback": {
+                  "type": "minecraft:uniform",
+                  "min": 2,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_axe",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Greed",
+                "color": "#d99307",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:looting": {
+                  "type": "minecraft:uniform",
+                  "min": 1,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 80
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:leather_helmet",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Propeller Hat",
+                "color": "#00ff00",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:feather_falling": {
+                  "type": "minecraft:uniform",
+                  "min": 1,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_components",
+              "components": {
+                "minecraft:dyed_color": 16711680
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_chestplate",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Cactus",
+                "color": "#30de00",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:thorns": {
+                  "type": "minecraft:uniform",
+                  "min": 2,
+                  "max": 5
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:wooden_sword",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Match",
+                "color": "#c23511",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:fire_aspect": {
+                  "type": "minecraft:uniform",
+                  "min": 1,
+                  "max": 4
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 100
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:crossbow",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Multiplier",
+                "color": "#96ffcb",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:piercing": {
+                  "type": "minecraft:uniform",
+                  "min": 1,
+                  "max": 4
+                },
+                "minecraft:multishot": 1
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 90
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:iron_axe",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Mjölnir",
+                "color": "#fff291",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:smite": {
+                  "type": "minecraft:uniform",
+                  "min": 2,
+                  "max": 5
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 90
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:stone_axe",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Primitive Chainsaw",
+                "color": "#383130",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:efficiency": {
+                  "type": "minecraft:uniform",
+                  "min": 3,
+                  "max": 6
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 90
+        },
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:golden_pickaxe",
+          "modifier": [
+            {
+              "type": "minecraft:set_name",
+              "target": "item_name",
+              "name": {
+                "text": "Primitive Mining Drill",
+                "color": "#756e6c",
+                "italic": false
+              }
+            },
+            {
+              "type": "minecraft:set_enchantments",
+              "enchantments": {
+                "minecraft:efficiency": {
+                  "type": "minecraft:uniform",
+                  "min": 3,
+                  "max": 6
+                }
+              }
+            },
+            {
+              "type": "minecraft:set_lore",
+              "mode": "append",
+              "lore": [
+                {
+                  "text": "MobCaptains",
+                  "color": "blue",
+                  "italic": false
+                }
+              ]
+            }
+          ],
+          "weight": 90
+        }
+      ]
+    }
+  ]
+}

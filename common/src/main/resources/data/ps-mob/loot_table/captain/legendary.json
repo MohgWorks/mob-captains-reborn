@@ -1,0 +1,41 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:loot_table",
+          "weight": 1,
+          "value": "ps-mob:base/common",
+          "condition": {
+            "type": "minecraft:killed_by_player"
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 6,
+          "value": "ps-mob:base/uncommon",
+          "condition": {
+            "type": "minecraft:killed_by_player"
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 13,
+          "value": "ps-mob:base/rare",
+          "condition": {
+            "type": "minecraft:killed_by_player"
+          }
+        },
+        {
+          "type": "minecraft:loot_table",
+          "weight": 80,
+          "value": "ps-mob:base/legendary",
+          "condition": {
+            "type": "minecraft:killed_by_player"
+          }
+        }
+      ]
+    }
+  ]
+}
